@@ -33,7 +33,7 @@ proc iconik_steam_timeout {slot} {
 }
 
 proc profile_file {} {
-	return "[homedir]/profiles/${::settings(profile_filename)}.tcl"
+	return "[data_directory]/profiles/${::settings(profile_filename)}.tcl"
 }
 
 proc profile_backup_file {} {
